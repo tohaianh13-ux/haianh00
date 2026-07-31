@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Affiliate Mastery - Xây Dựng Cỗ Máy Kiếm Tiền Tự Động</title>
+    <meta name="description" content="Khóa học thực chiến giúp bạn tạo hàng trăm bài viết và Video ngắn làm Affiliate bằng AI tự động không cần lộ mặt hay viết lách giỏi.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Notice Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-offer-wrapper">
+                <span class="top-tag"><i class="fa-solid fa-fire text-gold"></i> ƯU ĐÃI ĐẶC BIỆT</span>
+                <span class="top-offer-text">Giảm <strong class="text-gold">50% HÔM NAY</strong> + Tặng Bộ <strong class="text-cyan">500+ Prompt AI</strong> (Dành cho 100 suất đầu tiên)</span>
+            </div>
+            <div class="top-timer-wrapper">
+                <span class="timer-tag-text"><i class="fa-solid fa-clock text-gold"></i> Kết thúc sau:</span>
+                <div class="top-countdown">
+                    <span class="top-time-block" id="topHours">00</span>:
+                    <span class="top-time-block" id="topMins">14</span>:
+                    <span class="top-time-block" id="topSecs">35</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo brand-logo-wrapper">
+                <img src="logo.png" alt="Hải Anh Logo" class="brand-logo-img">
+                <span class="brand-logo-text">Khóa Học AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#pain-points">Nỗi đau</a></li>
+                <li><a href="#solution">Giải pháp AI</a></li>
+                <li><a href="#curriculum">Lộ trình</a></li>
+                <li><a href="#instructor">Giảng viên</a></li>
+                <li><a href="#testimonials">Học viên</a></li>
+                <li><a href="#pricing">Ưu đãi</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="#pricing" class="btn btn-sm btn-glow">Nhận Ưu Đãi</a>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: HERO SECTION -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge-row">
+                    <span class="badge badge-gold"><i class="fa-solid fa-crown"></i> Khóa Học Thực Chiến 2026</span>
+                    <span class="badge badge-live"><span class="pulse-dot"></span> LIVE STATUS: AI đang tự động tạo 50 video/ngày</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    XÂY DỰNG CỖ MÁY KIẾM TIỀN AFFILIATE TỰ ĐỘNG BẰNG AI
+                    <span class="gradient-text"><br>KHÔNG CẦN LỘ MẶT, KHÔNG CẦN GIỎI VIẾT LÁCH!</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Sở hữu quy trình tạo hàng trăm bài viết và Video ngắn chuẩn chuyển đổi mỗi ngày chỉ với vài cú click. Đòn bẩy công nghệ giúp dân văn phòng & newbie bứt phá thu nhập thụ động bền vững từ 0 đồng vốn.
+                </p>
+
+                <ul class="hero-bullets">
+                    <li><i class="fa-solid fa-bolt bullet-icon"></i> <span><strong>Tự động hóa 80% quy trình:</strong> Từ tìm sản phẩm hot trend đến sản xuất nội dung đa nền tảng (TikTok, Shopee, Reels).</span></li>
+                    <li><i class="fa-solid fa-user-ninja bullet-icon"></i> <span><strong>Chiến lược "Faceless Content":</strong> Kiếm hoa hồng khủng mà không cần quay mặt hay thu âm trực tiếp.</span></li>
+                    <li><i class="fa-solid fa-clock-rotate-left bullet-icon"></i> <span><strong>Tiết kiệm 90% thời gian:</strong> Tạo nội dung bằng AI trong 15 phút, bằng cả tuần làm việc thủ công.</span></li>
+                </ul>
+
+                <div class="hero-cta-box">
+                    <a href="#register-form" class="btn btn-lg btn-primary btn-glow-pulse">
+                        <i class="fa-solid fa-fire"></i> NHẬN ƯU ĐÃI 50% & BỘ PROMPT AI NGAY
+                    </a>
+                    <p class="cta-subtext"><i class="fa-solid fa-shield-halved"></i> Chỉ còn <strong class="highlight-text" id="seatsLeft">23</strong> suất ưu đãi cuối cùng cho 100 người đăng ký sớm nhất.</p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="dashboard-card-wrapper glass-panel">
+                    <div class="dashboard-header-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="bar-title">AI Affiliate Engine v4.2 - Automated Workflow</span>
+                    </div>
+                    <img src="dashboard.jpg" alt="AI Affiliate Automation Dashboard" class="dashboard-img">
+                    <div class="floating-stat-badge stat-1">
+                        <i class="fa-solid fa-chart-line text-cyan"></i>
+                        <div>
+                            <span class="stat-label">Hoa hồng tự động</span>
+                            <span class="stat-value">+24,850,000 VNĐ</span>
+                        </div>
+                    </div>
+                    <div class="floating-stat-badge stat-2">
+                        <i class="fa-solid fa-circle-check text-green"></i>
+                        <div>
+                            <span class="stat-label">Video đã xuất bản</span>
+                            <span class="stat-value">128 Video / 24h</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: PAIN POINTS (PAS) -->
+    <section class="pain-section" id="pain-points">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">NỖI ĐAU CỦA NEWBIE</span>
+                <h2 class="section-title">BẠN CÓ ĐANG KẸT TRONG <span class="gradient-red">"VÒNG XOÁY BẾ TẮC"</span> KHI LÀM AFFILIATE MARKETING?</h2>
+                <p class="section-subtitle">95% người mới bắt đầu bỏ cuộc chỉ sau 1 tháng vì những rào cản quá lớn dưới đây...</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="pain-card glass-panel border-red">
+                    <div class="card-icon-box red-icon">
+                        <i class="fa-solid fa-hourglass-half"></i>
+                    </div>
+                    <h3>Cạn kiệt ý tưởng & Tốn quá nhiều thời gian</h3>
+                    <p>Mỗi ngày vò đầu bứt tóc cả 3-4 tiếng đồng hồ chỉ để nghĩ kịch bản và viết bài review, nhưng đăng lên chỉ vỏn vẹn vài lượt xem? Bạn cảm thấy kiệt sức vì làm việc chăm chỉ mà kết quả bằng KHÔNG.</p>
+                </div>
+
+                <div class="pain-card glass-panel border-amber">
+                    <div class="card-icon-box amber-icon">
+                        <i class="fa-solid fa-video-slash"></i>
+                    </div>
+                    <h3>Nỗi sợ "Lên sóng" & Thiếu kỹ năng chuyên sâu</h3>
+                    <p>Bạn muốn làm Video ngắn kiếm tiền từ TikTok / Reels nhưng lại ngại đứng trước ống kính? Bạn không biết chỉnh sửa video chuyên nghiệp và thấy mình hoàn toàn "mù tò he" về công nghệ?</p>
+                </div>
+
+                <div class="pain-card glass-panel border-purple">
+                    <div class="card-icon-box purple-icon">
+                        <i class="fa-solid fa-chart-line-down"></i>
+                    </div>
+                    <h3>Cạnh tranh khốc liệt & Hoa hồng "nhỏ giọt"</h3>
+                    <p>Đã thử đủ mọi cách, làm theo hướng dẫn trên mạng nhưng hoa hồng nhận về không đủ trả tiền cà phê. Bạn dần mất niềm tin và nghi ngờ liệu Affiliate có thực sự dành cho người mới?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: AI SOLUTION -->
+    <section class="solution-section" id="solution">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag section-tag-cyan">BỨT PHÁ CÔNG NGHỆ</span>
+                <h2 class="section-title">ĐỪNG CỐ CÀY BỪA THỦ CÔNG!<br><span class="gradient-cyan">ĐÃ ĐẾN LÚC ĐỂ AI LÀM HẾT 80% VIỆC NẶNG NHỌC CHO BẠN!</span></h2>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comp-card comp-old glass-panel">
+                    <div class="comp-header border-bottom-red">
+                        <i class="fa-solid fa-xmark-circle text-red"></i>
+                        <h3>CÁCH LÀM CŨ (Thủ công)</h3>
+                    </div>
+                    <ul class="comp-list">
+                        <li><i class="fa-solid fa-xmark text-red"></i> Mất 5 tiếng chỉ để nghĩ 1 bài viết hoặc dựng 1 video.</li>
+                        <li><i class="fa-solid fa-xmark text-red"></i> Ngượng ngùng, tự ti không dám lộ mặt trước camera.</li>
+                        <li><i class="fa-solid fa-xmark text-red"></i> Dễ nản lòng và bỏ cuộc vì cạn kiệt năng lượng.</li>
+                        <li><i class="fa-solid fa-xmark text-red"></i> Thu nhập bấp bênh, hoa hồng lẹt đẹt vài chục nghìn.</li>
+                    </ul>
+                </div>
+
+                <div class="comp-vs-badge">VS</div>
+
+                <div class="comp-card comp-new glass-panel glowing-cyan">
+                    <div class="comp-header border-bottom-green">
+                        <i class="fa-solid fa-check-circle text-green"></i>
+                        <h3>CÁCH LÀM MỚI VỚI AI (Tự động hóa)</h3>
+                    </div>
+                    <ul class="comp-list">
+                        <li><i class="fa-solid fa-check text-green"></i> Chỉ 15 phút sản xuất hàng loạt 10 - 50 video chất lượng.</li>
+                        <li><i class="fa-solid fa-check text-green"></i> Lồng tiếng AI & hiệu ứng Faceless độc đáo không cần xuất hiện.</li>
+                        <li><i class="fa-solid fa-check text-green"></i> Nhẹ nhàng, thư thái, AI tự vận hành lịch đăng bài.</li>
+                        <li><i class="fa-solid fa-check text-green"></i> Dòng hoa hồng tự động tăng trưởng bền vững mỗi ngày.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="solution-highlights glass-panel text-center">
+                <p class="lead-text">
+                    Affiliate Marketing năm 2026 không còn là cuộc đua xem ai chăm chỉ hơn, mà là cuộc đua xem <strong>ai biết tận dụng đòn bẩy công nghệ thông minh hơn</strong>. Với sự trợ giúp của AI thế hệ mới, bạn chỉ cần sở hữu <strong>"Tư duy điều khiển AI"</strong> chuẩn xác.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CURRICULUM ROADMAP -->
+    <section class="curriculum-section" id="curriculum">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">LỘ TRÌNH THỰC CHIẾN</span>
+                <h2 class="section-title">LỘ TRÌNH 4 BƯỚC BIẾN AI THÀNH<br><span class="gradient-text">"CỖ MÁY SẢN XUẤT NỘI DUNG" LÀM AFFILIATE</span></h2>
+            </div>
+
+            <div class="timeline-wrapper">
+                <div class="timeline-step glass-panel">
+                    <div class="step-badge">BƯỚC 01</div>
+                    <div class="step-content">
+                        <h3>Module 1: Nền tảng tư duy & Chọn ngách sản phẩm "Bội thu"</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Định hình tư duy làm Affiliate bài bản, né tránh 95% sai lầm khiến newbie bỏ cuộc.</li>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Bí quyết dùng AI nghiên cứu ngách sản phẩm có tỷ lệ chuyển đổi cao nhất trên Shopee, TikTok Shop, Lazada.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-step glass-panel">
+                    <div class="step-badge">BƯỚC 02</div>
+                    <div class="step-content">
+                        <h3>Module 2: Làm chủ AI Content – Viết bài chuẩn SEO & Bán hàng đỉnh cao</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Nắm giữ cấu trúc câu lệnh (Prompt) biến AI thành trợ lý copywriting chuyên nghiệp.</li>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Tạo hàng loạt bài viết review, so sánh sản phẩm theo đúng tâm lý hành vi mua hàng.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-step glass-panel">
+                    <div class="step-badge">BƯỚC 03</div>
+                    <div class="step-content">
+                        <h3>Module 3: Tuyệt chiêu "Faceless Short-Video" tự động bằng AI</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Hướng dẫn chi tiết tạo kịch bản, lồng tiếng AI tự nhiên và dựng video ngắn không cần lộ mặt.</li>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Quy trình sản xuất hàng loạt (Bulk Creation) 30-50 video/ngày chỉ với vài thao tác đơn giản.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-step glass-panel">
+                    <div class="step-badge">BƯỚC 04</div>
+                    <div class="step-content">
+                        <h3>Module 4: Vận hành tự động & Tối ưu dòng tiền thụ động</h3>
+                        <ul>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Xây dựng lịch đóng bài tự động đa kênh (TikTok, Reels, Youtube Shorts, Blog).</li>
+                            <li><i class="fa-solid fa-circle-dot text-cyan"></i> Đọc chỉ số chuyển đổi, tinh chỉnh nội dung để dòng hoa hồng chảy về tài khoản bền vững.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: EXPERT / INSTRUCTOR PROFILE -->
+    <section class="instructor-section" id="instructor">
+        <div class="container">
+            <div class="instructor-card glass-panel glowing-gold">
+                <div class="instructor-grid">
+                    <div class="instructor-avatar-box">
+                        <div class="avatar-frame">
+                            <img src="avatar.jpg" alt="Giảng viên Tô Hải Anh" class="instructor-img">
+                            <span class="online-status-badge"><span class="pulse-dot"></span> Trực tuyến hỗ trợ</span>
+                        </div>
+                    </div>
+                    <div class="instructor-info">
+                        <span class="section-tag section-tag-gold"><i class="fa-solid fa-user-check"></i> NGƯỜI ĐỒNG HÀNH CÙNG BẠN</span>
+                        <h2 class="instructor-name">TÔ HẢI ANH</h2>
+                        <p class="instructor-title">Founder & Expert tại AI Affiliate Mastery</p>
+                        
+                        <div class="instructor-bio">
+                            <p>Chào bạn, tôi là <strong>Tô Hải Anh</strong>. Với hơn 5 năm kinh nghiệm thực chiến mảng MMO & Affiliate Marketing, tôi hiểu rất rõ những khó khăn của người mới: cạn ý tưởng, sợ quay mặt và bế tắc vì tốn quá nhiều thời gian làm thủ công.</p>
+                            <p>Khóa học này là toàn bộ bộ quy trình đóng gói dạng <em>"Cầm tay chỉ việc"</em>, giúp bạn làm chủ công nghệ AI, biến AI thành trợ lý đắc lực tạo hàng trăm nội dung bán hàng tự động mỗi ngày.</p>
+                        </div>
+
+                        <div class="instructor-stats-row">
+                            <div class="inst-stat">
+                                <span class="inst-num text-gold">5+</span>
+                                <span class="inst-text">Năm kinh nghiệm MMO</span>
+                            </div>
+                            <div class="inst-stat">
+                                <span class="inst-num text-cyan">1.000+</span>
+                                <span class="inst-text">Học viên đã đồng hành</span>
+                            </div>
+                            <div class="inst-stat">
+                                <span class="inst-num text-green">80%</span>
+                                <span class="inst-text">Tự động hóa bằng AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: TESTIMONIALS -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag section-tag-green">HỌC VIÊN THẬT - KẾT QUẢ THẬT</span>
+                <h2 class="section-title">HỌ CŨNG LÀ NEWBIE NHƯ BẠN...<br><span class="gradient-green">VÀ ĐÂY LÀ KẾT QUẢ SAU KHI ÁP DỤNG AI!</span></h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-panel">
+                    <div class="user-info">
+                        <div class="user-avatar bg-purple">MA</div>
+                        <div>
+                            <h4>Chị Minh Anh</h4>
+                            <span class="user-sub">32 tuổi - Kế toán viên (Hà Nội)</span>
+                        </div>
+                    </div>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Mình ngại lên sóng lắm vì tự tin ngoại hình, lại bận chăm con nhỏ. Nhờ lộ trình Faceless Video trong khóa học, mình tạo kênh TikTok review đồ gia dụng hoàn toàn bằng giọng lồng tiếng AI. Tháng vừa rồi mình nổ hơn 120 đơn, có thêm nguồn thu nhập trang trải tiền sữa cho con!"
+                    </p>
+                    <div class="proof-tag"><i class="fa-solid fa-circle-check text-green"></i> Đã xác minh học viên</div>
+                </div>
+
+                <div class="testimonial-card glass-panel">
+                    <div class="user-info">
+                        <div class="user-avatar bg-cyan">QB</div>
+                        <div>
+                            <h4>Bạn Quốc Bảo</h4>
+                            <span class="user-sub">21 tuổi - Sinh viên Đại học (TP.HCM)</span>
+                        </div>
+                    </div>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">
+                        "Lúc đầu em tưởng làm AI phải học lập trình phức tạp. Ai ngờ khóa học hướng dẫn dạng Cầm tay chỉ việc, copy-paste Prompt là ra kết quả. Mỗi ngày em chỉ mất 30 phút buổi tối để vận hành cỗ máy đăng bài."
+                    </p>
+                    <div class="proof-tag"><i class="fa-solid fa-circle-check text-green"></i> Đã xác minh học viên</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: PRICING & BONUSES -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag section-tag-gold">ĐẦU TƯ CHO TƯƠNG LAI</span>
+                <h2 class="section-title">ĐẦU TƯ BẢN THÂN VỚI <span class="gradient-gold">ƯU ĐÃI ĐẶC BIỆT HÔM NAY</span></h2>
+            </div>
+
+            <div class="bonuses-wrapper">
+                <h3 class="bonuses-title text-center"><i class="fa-solid fa-gift text-gold"></i> BỘ QUÀ TẶNG ĐẶC QUYỀN (TẶNG KÈM KHI ĐĂNG KÝ HÔM NAY):</h3>
+                <div class="bonuses-grid">
+                    <div class="bonus-card glass-panel border-gold">
+                        <div class="bonus-icon">🎁</div>
+                        <h4>Bonus 1: Bộ 500+ Prompt AI Độc Quyền</h4>
+                        <p>Các câu lệnh chuẩn hóa dành riêng cho Affiliate giúp AI tạo bài viết & kịch bản bán hàng tự động.</p>
+                        <span class="bonus-value">Trị giá: 1.500.000đ</span>
+                    </div>
+
+                    <div class="bonus-card glass-panel border-gold">
+                        <div class="bonus-icon">🎬</div>
+                        <h4>Bonus 2: Thư viện 100+ Kịch Bản Video Hot Trend</h4>
+                        <p>Tổng hợp mẫu kịch bản video ngắn triệu view đã chứng minh hiệu quả giữ chân người xem.</p>
+                        <span class="bonus-value">Trị giá: 990.000đ</span>
+                    </div>
+
+                    <div class="bonus-card glass-panel border-gold">
+                        <div class="bonus-icon">🤝</div>
+                        <h4>Bonus 3: Group Hỗ Trợ Độc Quyền 1:1</h4>
+                        <p>Quyền tham gia cộng đồng kín, giải đáp thắc mắc và cập nhật thuật toán AI trọn đời.</p>
+                        <span class="bonus-value">Trị giá: Vô giá</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing Box -->
+            <div class="pricing-box glass-panel glowing-gold text-center">
+                <div class="pricing-badge">ƯU ĐÃI GIẢM 50%</div>
+                <div class="countdown-container">
+                    <p class="timer-label">Ưu đãi kết thúc sau:</p>
+                    <div class="timer-display" id="mainCountdown">
+                        <span class="time-block" id="hours">00</span> :
+                        <span class="time-block" id="minutes">14</span> :
+                        <span class="time-block" id="seconds">35</span>
+                    </div>
+                </div>
+
+                <div class="price-display">
+                    <span class="old-price">~~2.990.000 VNĐ~~</span>
+                    <span class="new-price">1.490.000 VNĐ</span>
+                </div>
+
+                <p class="price-note">Áp dụng cho 100 suất đăng ký đầu tiên (Đã có <strong>77</strong> người đăng ký thành công)</p>
+
+                <a href="#register-form" class="btn btn-xl btn-gold btn-glow-pulse">
+                    <i class="fa-solid fa-cart-shopping"></i> ĐĂNG KÝ GIỮ SUẤT GIẢM 50% + BỘ PROMPT 500+
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">GIẢI ĐÁP THẮC MẮC</span>
+                <h2 class="section-title">CÂU HỎI THƯỜNG GẶP (FAQ)</h2>
+            </div>
+
+            <div class="faq-accordion">
+                <div class="faq-item glass-panel">
+                    <div class="faq-question">
+                        <span>Q1: Tôi là người mới hoàn toàn, không rành công nghệ có học được không?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Hoàn toàn được! Khóa học được thiết kế theo phương pháp "Cầm tay chỉ việc". Mọi câu lệnh AI đều được chuẩn hóa sẵn, bạn chỉ cần copy, dán và tùy chỉnh theo hướng dẫn chi tiết từng bước.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel">
+                    <div class="faq-question">
+                        <span>Q2: Làm Affiliate bằng AI có cần phải bỏ vốn nhập hàng không?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Không! Affiliate Marketing là mô hình không cần nhập hàng, không đóng gói, không chăm sóc khách hàng. Bạn chỉ cần tập trung vào việc tạo nội dung thu hút lượt nhấp (traffic).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel">
+                    <div class="faq-question">
+                        <span>Q3: Tôi không muốn xuất hiện mặt trên mạng xã hội thì làm sao bán được hàng?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Đây chính là thế mạnh của khóa học! Lộ trình "Faceless Content" sẽ dạy bạn cách kết hợp hình ảnh sản phẩm, nhân tạo giọng nói AI và hiệu ứng dựng phim để tạo video triệu view mà không cần lộ mặt.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel">
+                    <div class="faq-question">
+                        <span>Q4: Tôi sẽ học khóa học này dưới hình thức nào?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Bạn sẽ được cấp tài khoản học Online qua video quay sẵn chất lượng HD, học mọi lúc mọi nơi trên điện thoại hoặc máy tính. Tài khoản có giá trị truy cập trọn đời.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: FINAL CTA & FORM -->
+    <section class="final-cta-section" id="register-form">
+        <div class="container">
+            <div class="form-wrapper glass-panel glowing-cyan">
+                <div class="form-header text-center">
+                    <span class="badge badge-gold"><i class="fa-solid fa-shield-cat"></i> Cam kết hoàn tiền trong 7 ngày nếu không hài lòng</span>
+                    <h2 class="form-title">CƠ HỘI ĐỂ BẠN THAY ĐỔI CÁCH LÀM KINH DOANH ONLINE ĐÃ ĐẾN!</h2>
+                    <p class="form-desc">Đừng tiếp tục lãng phí hàng giờ đồng hồ làm việc thủ công vô ích. Hãy để AI trở thành cánh tay đắc lực giúp bạn xây dựng cỗ máy thu nhập thụ động ngay hôm nay.</p>
+                </div>
+
+                <form class="lead-form" id="leadForm">
+                    <h3 class="text-center form-box-title">ĐIỀN THÔNG TIN ĐỂ NHẬN ƯU ĐÃI 50% (CHỈ CÒN 23 SUẤT)</h3>
+
+                    <div class="form-group">
+                        <label for="fullName"><i class="fa-solid fa-user"></i> Họ và Tên</label>
+                        <input type="text" id="fullName" placeholder="Nhập họ và tên của bạn..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone"><i class="fa-solid fa-phone"></i> Số điện thoại / Zalo</label>
+                        <input type="tel" id="phone" placeholder="Nhập số điện thoại Zalo..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email"><i class="fa-solid fa-envelope"></i> Địa chỉ Email</label>
+                        <input type="email" id="email" placeholder="Nhập địa chỉ email..." required>
+                    </div>
+
+                    <button type="submit" class="btn btn-xl btn-primary btn-glow-pulse btn-block">
+                        <i class="fa-solid fa-circle-check"></i> XÁC NHẬN ĐĂNG KÝ NGAY
+                    </button>
+
+                    <p class="security-text text-center">
+                        <i class="fa-solid fa-lock"></i> Bảo mật thông tin 100%. Hỗ trợ giải đáp qua Zalo ngay sau khi điền thông tin.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <img src="logo.png" alt="Hải Anh Logo" class="footer-logo-img">
+            <h4 class="footer-brand-title">Hải Anh - Khóa Học AI</h4>
+            <p>© 2026 HẢI ANH - AI Affiliate Mastery. Tất cả quyền được bảo lưu.</p>
+            <p class="footer-sub">Khóa học tối ưu cho Newbie & Dân Văn Phòng muốn tự động hóa thu nhập thụ động.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Social Proof Popup -->
+    <div class="floating-popup" id="liveNotification">
+        <div class="popup-icon"><i class="fa-solid fa-bell text-gold"></i></div>
+        <div class="popup-body">
+            <p class="popup-title" id="popName">Nguyễn Văn H. (Hà Nội)</p>
+            <p class="popup-text">Vừa đăng ký giữ suất <strong>Ưu đãi 50%</strong> (2 phút trước)</p>
+        </div>
+    </div>
+
+    <!-- Payment & Checkout Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-card modal-payment glass-panel glowing-gold">
+            <button class="modal-close-btn" onclick="closeModal()">&times;</button>
+            
+            <div class="modal-header-payment text-center">
+                <span class="badge badge-gold"><i class="fa-solid fa-circle-check"></i> ĐĂNG KÝ THÔNG TIN THÀNH CÔNG</span>
+                <h2 class="modal-payment-title">HOÀN TẤT THANH TOÁN GIỮ SUẤT ƯU ĐÃI 50%</h2>
+                <p class="payment-timer-text">Vui lòng quét mã QR hoặc chuyển khoản trong vòng <strong id="paymentTimer" class="text-gold">10:00</strong> để nhận bộ quà tặng <strong>500+ Prompt AI</strong> & giữ suất ưu đãi <strong>1.490.000 VNĐ</strong>.</p>
+            </div>
+
+            <div class="payment-body-grid">
+                <!-- QR Code Box -->
+                <div class="qr-box glass-panel text-center">
+                    <div class="qr-image-wrapper">
+                        <img id="qrImage" src="https://img.vietqr.io/image/MB-0987654321-compact2.png?amount=1490000&addInfo=AIAFF%20DK" alt="Mã VietQR Thanh Toán" class="qr-code-img">
+                    </div>
+                    <div class="qr-scan-badge"><i class="fa-solid fa-qrcode"></i> Quét mã bằng App Ngân hàng hoặc MoMo</div>
+                </div>
+
+                <!-- Bank Info Box -->
+                <div class="bank-info-box glass-panel">
+                    <div class="info-row">
+                        <span class="info-label"><i class="fa-solid fa-building-columns"></i> Ngân hàng:</span>
+                        <span class="info-value"><strong id="bankNameDisplay">MB BANK (NH Quân Đội)</strong></span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label"><i class="fa-solid fa-user-shield"></i> Chủ tài khoản:</span>
+                        <span class="info-value"><strong id="accountNameDisplay">TO HAI ANH</strong></span>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label"><i class="fa-solid fa-credit-card"></i> Số tài khoản:</span>
+                        <div class="copy-field">
+                            <strong id="accountNoDisplay" class="text-cyan">0387139596</strong>
+                            <button type="button" class="btn-copy" onclick="copyText('accountNoDisplay')"><i class="fa-solid fa-copy"></i> Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="info-row">
+                        <span class="info-label"><i class="fa-solid fa-money-bill-wave"></i> Số tiền:</span>
+                        <div class="copy-field">
+                            <strong id="payAmountDisplay" class="text-gold">1.490.000 VNĐ</strong>
+                            <button type="button" class="btn-copy" onclick="copyTextValue('1490000')"><i class="fa-solid fa-copy"></i> Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="info-row highlight-row">
+                        <span class="info-label"><i class="fa-solid fa-comment-dots"></i> Nội dung CK:</span>
+                        <div class="copy-field">
+                            <strong id="transferMemoDisplay" class="text-green">AIAFF 0987654321</strong>
+                            <button type="button" class="btn-copy" onclick="copyText('transferMemoDisplay')"><i class="fa-solid fa-copy"></i> Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="payment-verify-note glass-panel">
+                <i class="fa-solid fa-shield-halved text-gold"></i> 
+                <span><strong>QUY TRÌNH XÁC NHẬN:</strong> Hệ thống sẽ tự động đối soát biến động số dư thực tế về máy Admin (MB Bank <strong>0387139596</strong> - TO HAI ANH). Chỉ khi tiền thực tế đã về tài khoản, đơn hàng mới được tính là kích hoạt thành công.</span>
+            </div>
+
+            <div class="payment-footer text-center">
+                <button type="button" class="btn btn-lg btn-gold btn-glow-pulse btn-block" onclick="confirmPayment()">
+                    <i class="fa-solid fa-circle-check"></i> TÔI ĐÃ CHUYỂN KHOẢN THÀNH CÔNG
+                </button>
+                <p class="payment-help-text">
+                    <i class="fa-solid fa-headset"></i> Cần hỗ trợ ngay? 
+                    <a href="https://zalo.me/0373702762" target="_blank" class="text-cyan"><i class="fa-solid fa-comments"></i> Chat Zalo Admin</a> 
+                    <span class="text-muted">|</span> 
+                    <a href="https://t.me/+84373702762" target="_blank" class="text-cyan"><i class="fa-brands fa-telegram"></i> Chat Telegram Admin</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Status Check Modal -->
+    <div class="modal-overlay" id="statusModal">
+        <div class="modal-card modal-status glass-panel glowing-cyan text-center">
+            <button class="modal-close-btn" onclick="closeStatusModal()">&times;</button>
+            
+            <div class="status-icon-box">
+                <i class="fa-solid fa-arrows-rotate fa-spin text-cyan"></i>
+            </div>
+            
+            <h2 class="status-modal-title">HỆ THỐNG ĐANG ĐỐI SOÁT GIAO DỊCH</h2>
+            <p class="status-modal-desc">Đơn hàng của bạn đang chờ kiểm tra số dư nổ về điện thoại Admin...</p>
+
+            <div class="status-steps-box glass-panel text-left">
+                <div class="status-step-item done">
+                    <i class="fa-solid fa-circle-check text-green"></i>
+                    <span>1. Đăng ký thông tin học viên (Hoàn thành)</span>
+                </div>
+                <div class="status-step-item processing">
+                    <i class="fa-solid fa-spinner fa-spin text-cyan"></i>
+                    <span>2. Đối soát tiền về MB Bank - TO HAI ANH (Đang chờ...)</span>
+                </div>
+                <div class="status-step-item pending">
+                    <i class="fa-solid fa-lock text-muted"></i>
+                    <span>3. Duyệt tài khoản & nhận 500+ Prompt AI (Đợi xác nhận)</span>
+                </div>
+            </div>
+
+            <div class="status-notice-alert glass-panel border-gold text-left">
+                <p><i class="fa-solid fa-circle-info text-gold"></i> <strong>LƯU Ý:</strong> Chỉ khi biến động số dư nổ về máy Admin thành công, tài khoản mới được kích hoạt chính thức. Bạn có thể gửi ảnh bill chuyển khoản qua Zalo để Admin duyệt ngay trong 1 phút!</p>
+            </div>
+
+            <div class="status-modal-actions">
+                <a href="https://zalo.me/0373702762" target="_blank" class="btn btn-lg btn-primary btn-block">
+                    <i class="fa-solid fa-paper-plane"></i> GỬI ẢNH CHỤP BILL GIAO DỊCH CHO ADMIN (ZALO)
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Support Buttons (Zalo & Telegram) -->
+    <div class="floating-support-stack">
+        <a href="https://t.me/+84373702762" target="_blank" class="floating-support-btn btn-telegram" title="Chat Telegram Hỗ Trợ">
+            <div class="support-icon tele-icon"><i class="fa-brands fa-telegram"></i></div>
+            <span class="support-label">Telegram Admin</span>
+        </a>
+        <a href="https://zalo.me/0373702762" target="_blank" class="floating-support-btn btn-zalo" title="Chat Zalo Hỗ Trợ">
+            <div class="support-icon zalo-icon"><i class="fa-solid fa-comments"></i></div>
+            <span class="support-label">Zalo Hỗ Trợ 24/7</span>
+        </a>
+    </div>
+
+    <!-- Toast Notification for Copy -->
+    <div class="toast-notification" id="copyToast">
+        <i class="fa-solid fa-circle-check text-green"></i> Đã sao chép vào bộ nhớ tạm!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
